@@ -1,0 +1,8 @@
+version: 1.1.1
+files:
+  - url: NoteTracc-Setup.exe
+    sha512: wo0Wx6mgwMUWZxyKlS9uZgvCcgNSEaK2Ihzj+YVyO/y/X9rkYYWZ8+PKdpkjuEneX6W1BgKAZIfWf5tKoQ9UEA==
+    size: 121122740
+path: NoteTracc-Setup.exe
+sha512: wo0Wx6mgwMUWZxyKlS9uZgvCcgNSEaK2Ihzj+YVyO/y/X9rkYYWZ8+PKdpkjuEneX6W1BgKAZIfWf5tKoQ9UEA==
+releaseDate: '2027-01-01T21:14:44.838Z'
